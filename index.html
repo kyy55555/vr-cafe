@@ -10,7 +10,12 @@
       <a-box width="1.2" height="0.05" depth="0.8" position="0 0.75 -2" color="#4CC3D9"></a-box>
       <a-plane position="0 0 -4" rotation="-90 0 0" width="10" height="10" color="#8B5A2B"></a-plane>
       <a-sky color="#ECECEC"></a-sky>
-      <a-cylinder radius="0.05" height="0.1" color="white" position="0.2, 0.825, -2"></a-cylinder>
+
+        <a-cylinder radius="0.05" height="0.1" color="white" position="0.2, 0.825, -2"
+        animation="property: rotation; to: 0 360 0; loop: true; dur:4000; easing: linear">
+        <a-torus radius="0.025" radius-tubular="0.006" color="white"
+            position="0.065 0 0" rotation="0 0 90"></a-torus>
+        </a-cylinder>
       <a-cylinder radius="0.025" height="0.725" position="-0.55 0.3625 -1.65"></a-cylinder>
         <a-cylinder radius="0.025" height="0.725" position="0.55 0.3625 -1.65"></a-cylinder>
         <a-cylinder radius="0.025" height="0.725" position="-0.55 0.3625 -2.35"></a-cylinder>
